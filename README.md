@@ -14,3 +14,6 @@ Please refer to month-1-summary.md for the month a summary
 -week 9: consolidation and refactoring.
 ###Month 2 reflection
 I have been able to learn how to work with the excel file from my dataset for my project and it was very interesting to see my code for analysis the excel run perfectly though i encountered some challenges which i was able to solve.
+
+## Month 3: geospatial Python and automation
+-Week 10: Geopandas. Loaded, checked, joined and mapped my wards layer in code
